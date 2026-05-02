@@ -1,0 +1,1373 @@
+[
+  {
+    "id": "two-sum",
+    "number": 1,
+    "title": "Two Sum",
+    "difficulty": "Easy",
+    "topics": ["Array", "Hash Map"],
+    "description": "Given an array of integers `nums` and an integer `target`, return *indices of the two numbers such that they add up to `target`*.\n\nYou may assume that each input would have **exactly one solution**, and you may not use the same element twice.\n\nYou can return the answer in any order.",
+    "examples": [
+      { "input": "nums = [2,7,11,15], target = 9", "output": "[0,1]", "explanation": "Because nums[0] + nums[1] == 9, we return [0, 1]." },
+      { "input": "nums = [3,2,4], target = 6", "output": "[1,2]", "explanation": "" },
+      { "input": "nums = [3,3], target = 6", "output": "[0,1]", "explanation": "" }
+    ],
+    "constraints": ["2 <= nums.length <= 10^4", "-10^9 <= nums[i] <= 10^9", "-10^9 <= target <= 10^9", "Only one valid answer exists."],
+    "hints": ["Use a hash map to store the complement of each number as you iterate.", "For each number, check if its complement already exists in the map."],
+    "videoUrl": "https://www.youtube.com/watch?v=KLlXCFG5TnA",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "best-time-to-buy-sell-stock",
+    "number": 121,
+    "title": "Best Time to Buy and Sell Stock",
+    "difficulty": "Easy",
+    "topics": ["Array", "Sliding Window"],
+    "description": "You are given an array `prices` where `prices[i]` is the price of a given stock on the `i`th day.\n\nYou want to maximize your profit by choosing a **single day** to buy one stock and choosing a **different day in the future** to sell that stock.\n\nReturn *the maximum profit you can achieve from this transaction*. If you cannot achieve any profit, return `0`.",
+    "examples": [
+      { "input": "prices = [7,1,5,3,6,4]", "output": "5", "explanation": "Buy on day 2 (price = 1) and sell on day 5 (price = 6), profit = 6-1 = 5." },
+      { "input": "prices = [7,6,4,3,1]", "output": "0", "explanation": "In this case, no transactions are done and the max profit = 0." }
+    ],
+    "constraints": ["1 <= prices.length <= 10^5", "0 <= prices[i] <= 10^4"],
+    "hints": ["Track the minimum price seen so far and the maximum profit."],
+    "videoUrl": "https://www.youtube.com/watch?v=1pkOgXD63yU",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "contains-duplicate",
+    "number": 217,
+    "title": "Contains Duplicate",
+    "difficulty": "Easy",
+    "topics": ["Array", "Hash Set"],
+    "description": "Given an integer array `nums`, return `true` if any value appears **at least twice** in the array, and return `false` if every element is distinct.",
+    "examples": [
+      { "input": "nums = [1,2,3,1]", "output": "true", "explanation": "" },
+      { "input": "nums = [1,2,3,4]", "output": "false", "explanation": "" },
+      { "input": "nums = [1,1,1,3,3,4,3,2,4,2]", "output": "true", "explanation": "" }
+    ],
+    "constraints": ["1 <= nums.length <= 10^5", "-10^9 <= nums[i] <= 10^9"],
+    "hints": ["Use a hash set and check for duplicates as you insert."],
+    "videoUrl": "https://www.youtube.com/watch?v=3OamzN90kPg",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "product-of-array-except-self",
+    "number": 238,
+    "title": "Product of Array Except Self",
+    "difficulty": "Medium",
+    "topics": ["Array", "Prefix Sum"],
+    "description": "Given an integer array `nums`, return an array `answer` such that `answer[i]` is equal to the product of all the elements of `nums` except `nums[i]`.\n\nThe product of any prefix or suffix of `nums` is **guaranteed** to fit in a **32-bit** integer.\n\nYou must write an algorithm that runs in `O(n)` time and without using the division operation.",
+    "examples": [
+      { "input": "nums = [1,2,3,4]", "output": "[24,12,8,6]", "explanation": "" },
+      { "input": "nums = [-1,1,0,-3,3]", "output": "[0,0,9,0,0]", "explanation": "" }
+    ],
+    "constraints": ["2 <= nums.length <= 10^5", "-30 <= nums[i] <= 30"],
+    "hints": ["Use prefix and suffix product arrays.", "Can you do it with O(1) extra space?"],
+    "videoUrl": "https://www.youtube.com/watch?v=bNvIQI2wAjk",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "maximum-subarray",
+    "number": 53,
+    "title": "Maximum Subarray",
+    "difficulty": "Medium",
+    "topics": ["Array", "Dynamic Programming"],
+    "description": "Given an integer array `nums`, find the subarray with the largest sum, and return *its sum*.",
+    "examples": [
+      { "input": "nums = [-2,1,-3,4,-1,2,1,-5,4]", "output": "6", "explanation": "The subarray [4,-1,2,1] has the largest sum 6." },
+      { "input": "nums = [1]", "output": "1", "explanation": "" },
+      { "input": "nums = [5,4,-1,7,8]", "output": "23", "explanation": "" }
+    ],
+    "constraints": ["1 <= nums.length <= 10^5", "-10^4 <= nums[i] <= 10^4"],
+    "hints": ["Use Kadane's algorithm — reset the running sum to 0 when it goes negative."],
+    "videoUrl": "https://www.youtube.com/watch?v=5WZl3MMT0Eg",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "maximum-product-subarray",
+    "number": 152,
+    "title": "Maximum Product Subarray",
+    "difficulty": "Medium",
+    "topics": ["Array", "Dynamic Programming"],
+    "description": "Given an integer array `nums`, find a subarray that has the largest product, and return *the product*.",
+    "examples": [
+      { "input": "nums = [2,3,-2,4]", "output": "6", "explanation": "[2,3] has the largest product 6." },
+      { "input": "nums = [-2,0,-1]", "output": "0", "explanation": "" }
+    ],
+    "constraints": ["1 <= nums.length <= 2 * 10^4", "-10 <= nums[i] <= 10"],
+    "hints": ["Track both the maximum and minimum product at each index."],
+    "videoUrl": "https://www.youtube.com/watch?v=lXVy6YWFcRM",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "find-minimum-in-rotated-sorted-array",
+    "number": 153,
+    "title": "Find Minimum in Rotated Sorted Array",
+    "difficulty": "Medium",
+    "topics": ["Array", "Binary Search"],
+    "description": "Suppose an array of length `n` sorted in ascending order is **rotated** between `1` and `n` times. Given the sorted rotated array `nums` of **unique** elements, return *the minimum element of this array*.\n\nYou must write an algorithm that runs in `O(log n)` time.",
+    "examples": [
+      { "input": "nums = [3,4,5,1,2]", "output": "1", "explanation": "" },
+      { "input": "nums = [4,5,6,7,0,1,2]", "output": "0", "explanation": "" }
+    ],
+    "constraints": ["n == nums.length", "1 <= n <= 5000"],
+    "hints": ["Use binary search. Compare mid with right to determine which half is sorted."],
+    "videoUrl": "https://www.youtube.com/watch?v=nIVW4P8b1VA",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "search-in-rotated-sorted-array",
+    "number": 33,
+    "title": "Search in Rotated Sorted Array",
+    "difficulty": "Medium",
+    "topics": ["Array", "Binary Search"],
+    "description": "Given the array `nums` after the possible rotation and an integer `target`, return *the index of `target` if it is in `nums`, or `-1` if it is not in `nums`*.",
+    "examples": [
+      { "input": "nums = [4,5,6,7,0,1,2], target = 0", "output": "4", "explanation": "" },
+      { "input": "nums = [4,5,6,7,0,1,2], target = 3", "output": "-1", "explanation": "" }
+    ],
+    "constraints": ["1 <= nums.length <= 5000", "-10^4 <= nums[i] <= 10^4"],
+    "hints": ["Determine which half is sorted, then check if target is in that half."],
+    "videoUrl": "https://www.youtube.com/watch?v=U8XENwh8Oy8",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "3sum",
+    "number": 15,
+    "title": "3Sum",
+    "difficulty": "Medium",
+    "topics": ["Array", "Two Pointers"],
+    "description": "Given an integer array nums, return all the triplets `[nums[i], nums[j], nums[k]]` such that `i != j`, `i != k`, and `j != k`, and `nums[i] + nums[j] + nums[k] == 0`.\n\nNotice that the solution set must not contain duplicate triplets.",
+    "examples": [
+      { "input": "nums = [-1,0,1,2,-1,-4]", "output": "[[-1,-1,2],[-1,0,1]]", "explanation": "" },
+      { "input": "nums = [0,1,1]", "output": "[]", "explanation": "" },
+      { "input": "nums = [0,0,0]", "output": "[[0,0,0]]", "explanation": "" }
+    ],
+    "constraints": ["3 <= nums.length <= 3000", "-10^5 <= nums[i] <= 10^5"],
+    "hints": ["Sort the array first. Fix one element and use two pointers for the rest."],
+    "videoUrl": "https://www.youtube.com/watch?v=jzZsG8n2R9A",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "container-with-most-water",
+    "number": 11,
+    "title": "Container With Most Water",
+    "difficulty": "Medium",
+    "topics": ["Array", "Two Pointers"],
+    "description": "You are given an integer array `height` of length `n`. There are `n` vertical lines. Find two lines that together with the x-axis form a container, such that the container contains the most water.\n\nReturn *the maximum amount of water a container can store*.",
+    "examples": [
+      { "input": "height = [1,8,6,2,5,4,8,3,7]", "output": "49", "explanation": "" },
+      { "input": "height = [1,1]", "output": "1", "explanation": "" }
+    ],
+    "constraints": ["n == height.length", "2 <= n <= 10^5"],
+    "hints": ["Use two pointers from both ends. Move the pointer with the smaller height."],
+    "videoUrl": "https://www.youtube.com/watch?v=UuiTKBwPgAo",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "sum-of-two-integers",
+    "number": 371,
+    "title": "Sum of Two Integers",
+    "difficulty": "Medium",
+    "topics": ["Bit Manipulation"],
+    "description": "Given two integers `a` and `b`, return *the sum of the two integers* **without** using the operators `+` and `-`.",
+    "examples": [
+      { "input": "a = 1, b = 2", "output": "3", "explanation": "" },
+      { "input": "a = 2, b = 3", "output": "5", "explanation": "" }
+    ],
+    "constraints": ["-1000 <= a, b <= 1000"],
+    "hints": ["Use XOR for sum without carry, AND + left-shift for carry."],
+    "videoUrl": "https://www.youtube.com/watch?v=gVUrDV4tZfY",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "number-of-1-bits",
+    "number": 191,
+    "title": "Number of 1 Bits",
+    "difficulty": "Easy",
+    "topics": ["Bit Manipulation"],
+    "description": "Write a function that takes the binary representation of a positive integer and returns the number of set bits it has (also known as the **Hamming weight**).",
+    "examples": [
+      { "input": "n = 11", "output": "3", "explanation": "11 in binary is 1011, so it has 3 set bits." },
+      { "input": "n = 128", "output": "1", "explanation": "" }
+    ],
+    "constraints": ["1 <= n <= 2^31 - 1"],
+    "hints": ["n & (n-1) clears the lowest set bit — count how many times you can do this."],
+    "videoUrl": "https://www.youtube.com/watch?v=5Km3utixwZs",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "counting-bits",
+    "number": 338,
+    "title": "Counting Bits",
+    "difficulty": "Easy",
+    "topics": ["Bit Manipulation", "Dynamic Programming"],
+    "description": "Given an integer `n`, return *an array* `ans` *of length* `n + 1` *such that for each* `i` (`0 <= i <= n`), `ans[i]` *is the* **number of** `1`**'s** *in the binary representation of* `i`.",
+    "examples": [
+      { "input": "n = 2", "output": "[0,1,1]", "explanation": "" },
+      { "input": "n = 5", "output": "[0,1,1,2,1,2]", "explanation": "" }
+    ],
+    "constraints": ["0 <= n <= 10^5"],
+    "hints": ["dp[i] = dp[i >> 1] + (i & 1)."],
+    "videoUrl": "https://www.youtube.com/watch?v=RyBM56RIWrM",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "missing-number",
+    "number": 268,
+    "title": "Missing Number",
+    "difficulty": "Easy",
+    "topics": ["Array", "Bit Manipulation", "Math"],
+    "description": "Given an array `nums` containing `n` distinct numbers in the range `[0, n]`, return *the only number in the range that is missing from the array*.",
+    "examples": [
+      { "input": "nums = [3,0,1]", "output": "2", "explanation": "" },
+      { "input": "nums = [9,6,4,2,3,5,7,0,1]", "output": "8", "explanation": "" }
+    ],
+    "constraints": ["n == nums.length", "1 <= n <= 10^4"],
+    "hints": ["XOR all indices and all values — the missing number remains."],
+    "videoUrl": "https://www.youtube.com/watch?v=WnPLSRLSANE",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "reverse-bits",
+    "number": 190,
+    "title": "Reverse Bits",
+    "difficulty": "Easy",
+    "topics": ["Bit Manipulation"],
+    "description": "Reverse bits of a given 32 bits unsigned integer.",
+    "examples": [
+      { "input": "n = 00000010100101000001111010011100", "output": "964176192", "explanation": "" }
+    ],
+    "constraints": ["The input must be a binary string of length 32"],
+    "hints": ["Iterate 32 times, extract the least significant bit and shift it into result."],
+    "videoUrl": "https://www.youtube.com/watch?v=UcoN6UjAI64",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "climbing-stairs",
+    "number": 70,
+    "title": "Climbing Stairs",
+    "difficulty": "Easy",
+    "topics": ["Dynamic Programming"],
+    "description": "You are climbing a staircase. It takes `n` steps to reach the top.\n\nEach time you can either climb `1` or `2` steps. In how many distinct ways can you climb to the top?",
+    "examples": [
+      { "input": "n = 2", "output": "2", "explanation": "1+1, 2" },
+      { "input": "n = 3", "output": "3", "explanation": "1+1+1, 1+2, 2+1" }
+    ],
+    "constraints": ["1 <= n <= 45"],
+    "hints": ["This is essentially Fibonacci. dp[n] = dp[n-1] + dp[n-2]."],
+    "videoUrl": "https://www.youtube.com/watch?v=Y0lT9Fck7qI",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "coin-change",
+    "number": 322,
+    "title": "Coin Change",
+    "difficulty": "Medium",
+    "topics": ["Dynamic Programming"],
+    "description": "You are given an integer array `coins` representing coins of different denominations and an integer `amount` representing a total amount of money.\n\nReturn *the fewest number of coins that you need to make up that amount*. If that amount of money cannot be made up by any combination of the coins, return `-1`.",
+    "examples": [
+      { "input": "coins = [1,5,10], amount = 11", "output": "2", "explanation": "" },
+      { "input": "coins = [2], amount = 3", "output": "-1", "explanation": "" }
+    ],
+    "constraints": ["1 <= coins.length <= 12", "1 <= coins[i] <= 2^31 - 1", "0 <= amount <= 10^4"],
+    "hints": ["Bottom-up DP: dp[i] = min(dp[i], dp[i - coin] + 1) for each coin."],
+    "videoUrl": "https://www.youtube.com/watch?v=H9bfqozjoqs",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "longest-increasing-subsequence",
+    "number": 300,
+    "title": "Longest Increasing Subsequence",
+    "difficulty": "Medium",
+    "topics": ["Dynamic Programming", "Binary Search"],
+    "description": "Given an integer array `nums`, return *the length of the longest strictly increasing subsequence*.",
+    "examples": [
+      { "input": "nums = [10,9,2,5,3,7,101,18]", "output": "4", "explanation": "The LIS is [2,3,7,101]." },
+      { "input": "nums = [7,7,7,7]", "output": "1", "explanation": "" }
+    ],
+    "constraints": ["1 <= nums.length <= 2500"],
+    "hints": ["dp[i] = max(dp[j]+1) for all j < i where nums[j] < nums[i]."],
+    "videoUrl": "https://www.youtube.com/watch?v=cjWnW0hdF1Y",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "longest-common-subsequence",
+    "number": 1143,
+    "title": "Longest Common Subsequence",
+    "difficulty": "Medium",
+    "topics": ["Dynamic Programming"],
+    "description": "Given two strings `text1` and `text2`, return *the length of their longest common subsequence*. If there is no common subsequence, return `0`.",
+    "examples": [
+      { "input": "text1 = \"abcde\", text2 = \"ace\"", "output": "3", "explanation": "The LCS is 'ace'." },
+      { "input": "text1 = \"abc\", text2 = \"abc\"", "output": "3", "explanation": "" }
+    ],
+    "constraints": ["1 <= text1.length, text2.length <= 1000"],
+    "hints": ["2D DP: dp[i][j] = dp[i-1][j-1]+1 if chars match, else max(dp[i-1][j], dp[i][j-1])."],
+    "videoUrl": "https://www.youtube.com/watch?v=Ua0GhsJSlWM",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "word-break",
+    "number": 139,
+    "title": "Word Break",
+    "difficulty": "Medium",
+    "topics": ["Dynamic Programming", "Trie"],
+    "description": "Given a string `s` and a dictionary of strings `wordDict`, return `true` if `s` can be segmented into a space-separated sequence of one or more dictionary words.",
+    "examples": [
+      { "input": "s = \"leetcode\", wordDict = [\"leet\",\"code\"]", "output": "true", "explanation": "" },
+      { "input": "s = \"applepenapple\", wordDict = [\"apple\",\"pen\"]", "output": "true", "explanation": "" },
+      { "input": "s = \"catsandog\", wordDict = [\"cats\",\"dog\",\"sand\",\"and\",\"cat\"]", "output": "false", "explanation": "" }
+    ],
+    "constraints": ["1 <= s.length <= 300"],
+    "hints": ["dp[i] = true if any dp[j] is true and s[j..i] is in wordDict."],
+    "videoUrl": "https://www.youtube.com/watch?v=Sx9NNgInc3A",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "combination-sum-iv",
+    "number": 377,
+    "title": "Combination Sum IV",
+    "difficulty": "Medium",
+    "topics": ["Dynamic Programming"],
+    "description": "Given an array of **distinct** integers `nums` and a target integer `target`, return *the number of possible combinations that add up to `target`*.",
+    "examples": [
+      { "input": "nums = [1,2,3], target = 4", "output": "7", "explanation": "" }
+    ],
+    "constraints": ["1 <= nums.length <= 200", "1 <= nums[i] <= 1000"],
+    "hints": ["dp[i] += dp[i - num] for each num in nums."],
+    "videoUrl": "https://www.youtube.com/watch?v=dw2nMCxG0ik",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "house-robber",
+    "number": 198,
+    "title": "House Robber",
+    "difficulty": "Medium",
+    "topics": ["Dynamic Programming"],
+    "description": "You are a professional robber planning to rob houses along a street. Adjacent houses have security systems connected. Given an integer array `nums` representing the amount of money of each house, return *the maximum amount of money you can rob tonight*.",
+    "examples": [
+      { "input": "nums = [1,2,3,1]", "output": "4", "explanation": "Rob house 1 (money = 1) then rob house 3 (money = 3)." },
+      { "input": "nums = [2,7,9,3,1]", "output": "12", "explanation": "" }
+    ],
+    "constraints": ["1 <= nums.length <= 100"],
+    "hints": ["dp[i] = max(dp[i-1], dp[i-2] + nums[i])."],
+    "videoUrl": "https://www.youtube.com/watch?v=73r3KWiEvyk",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "house-robber-ii",
+    "number": 213,
+    "title": "House Robber II",
+    "difficulty": "Medium",
+    "topics": ["Dynamic Programming"],
+    "description": "All houses at this place are **arranged in a circle**. Return *the maximum amount of money you can rob tonight without alerting the police*.",
+    "examples": [
+      { "input": "nums = [2,3,2]", "output": "3", "explanation": "" },
+      { "input": "nums = [1,2,3,1]", "output": "4", "explanation": "" }
+    ],
+    "constraints": ["1 <= nums.length <= 100"],
+    "hints": ["Run house robber twice: once on nums[0..n-2] and once on nums[1..n-1]. Take the max."],
+    "videoUrl": "https://www.youtube.com/watch?v=rWAJCfYYOvM",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "decode-ways",
+    "number": 91,
+    "title": "Decode Ways",
+    "difficulty": "Medium",
+    "topics": ["Dynamic Programming"],
+    "description": "A message containing letters from A-Z can be encoded into numbers using: 'A'->1, 'B'->2, ..., 'Z'->26. Given a string `s` containing only digits, return *the number of ways to decode it*.",
+    "examples": [
+      { "input": "s = \"12\"", "output": "2", "explanation": "\"12\" could be decoded as \"AB\" (1 2) or \"L\" (12)." },
+      { "input": "s = \"226\"", "output": "3", "explanation": "" }
+    ],
+    "constraints": ["1 <= s.length <= 100"],
+    "hints": ["dp[i] = dp[i-1] if s[i] is valid + dp[i-2] if s[i-1..i] is in 10..26."],
+    "videoUrl": "https://www.youtube.com/watch?v=6aEyTjOwlJU",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "unique-paths",
+    "number": 62,
+    "title": "Unique Paths",
+    "difficulty": "Medium",
+    "topics": ["Dynamic Programming", "Math"],
+    "description": "There is a robot on an `m x n` grid. The robot can only move either down or right at any point in time. Given `m` and `n`, return *the number of possible unique paths*.",
+    "examples": [
+      { "input": "m = 3, n = 7", "output": "28", "explanation": "" },
+      { "input": "m = 3, n = 2", "output": "3", "explanation": "" }
+    ],
+    "constraints": ["1 <= m, n <= 100"],
+    "hints": ["dp[i][j] = dp[i-1][j] + dp[i][j-1]."],
+    "videoUrl": "https://www.youtube.com/watch?v=IlEsdxuD4lY",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "jump-game",
+    "number": 55,
+    "title": "Jump Game",
+    "difficulty": "Medium",
+    "topics": ["Dynamic Programming", "Greedy"],
+    "description": "You are given an integer array `nums`. You are initially positioned at the array's **first index**, and each element in the array represents your maximum jump length at that position.\n\nReturn `true` *if you can reach the last index, or* `false` *otherwise*.",
+    "examples": [
+      { "input": "nums = [2,3,1,1,4]", "output": "true", "explanation": "" },
+      { "input": "nums = [3,2,1,0,4]", "output": "false", "explanation": "" }
+    ],
+    "constraints": ["1 <= nums.length <= 10^4"],
+    "hints": ["Track the maximum index reachable as you iterate."],
+    "videoUrl": "https://www.youtube.com/watch?v=Yan0cv2cLy8",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "clone-graph",
+    "number": 133,
+    "title": "Clone Graph",
+    "difficulty": "Medium",
+    "topics": ["Graph", "BFS", "DFS"],
+    "description": "Given a reference of a node in a **connected** undirected graph, return a **deep copy** (clone) of the graph.",
+    "examples": [
+      { "input": "adjList = [[2,4],[1,3],[2,4],[1,3]]", "output": "[[2,4],[1,3],[2,4],[1,3]]", "explanation": "" }
+    ],
+    "constraints": ["The number of nodes in the graph is in the range [0, 100]."],
+    "hints": ["Use a hash map to map original nodes to their clones. DFS/BFS to traverse."],
+    "videoUrl": "https://www.youtube.com/watch?v=mQeF6bN8hMk",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "course-schedule",
+    "number": 207,
+    "title": "Course Schedule",
+    "difficulty": "Medium",
+    "topics": ["Graph", "Topological Sort", "DFS"],
+    "description": "There are a total of `numCourses` courses you have to take. You are given an array `prerequisites`. Return `true` if you can finish all courses.",
+    "examples": [
+      { "input": "numCourses = 2, prerequisites = [[1,0]]", "output": "true", "explanation": "" },
+      { "input": "numCourses = 2, prerequisites = [[1,0],[0,1]]", "output": "false", "explanation": "Cycle detected." }
+    ],
+    "constraints": ["1 <= numCourses <= 2000"],
+    "hints": ["Build an adjacency list. DFS with a 'visiting' set to detect cycles."],
+    "videoUrl": "https://www.youtube.com/watch?v=EgI5nU9etnU",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "pacific-atlantic-water-flow",
+    "number": 417,
+    "title": "Pacific Atlantic Water Flow",
+    "difficulty": "Medium",
+    "topics": ["Graph", "BFS", "DFS"],
+    "description": "There is an `m x n` rectangular island that borders both the **Pacific Ocean** and **Atlantic Ocean**. Return *a list of grid coordinates* `result` *where* `result[i] = [ri, ci]` *denotes that rain water can flow from cell* `(ri, ci)` *to both the Pacific and Atlantic oceans*.",
+    "examples": [
+      { "input": "heights = [[1,2,2,3,5],[3,2,3,4,4],[2,4,5,3,1],[6,7,1,4,5],[5,1,1,2,4]]", "output": "[[0,4],[1,3],[1,4],[2,2],[3,0],[3,1],[4,0]]", "explanation": "" }
+    ],
+    "constraints": ["m == heights.length", "n == heights[r].length", "1 <= m, n <= 200"],
+    "hints": ["BFS/DFS from ocean borders inward. Find intersection of reachable cells."],
+    "videoUrl": "https://www.youtube.com/watch?v=s-VwZnNxIYw",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "number-of-islands",
+    "number": 200,
+    "title": "Number of Islands",
+    "difficulty": "Medium",
+    "topics": ["Graph", "BFS", "DFS", "Union Find"],
+    "description": "Given an `m x n` 2D binary grid `grid` which represents a map of `'1'`s (land) and `'0'`s (water), return *the number of islands*.",
+    "examples": [
+      { "input": "grid = [[\"1\",\"1\",\"1\",\"1\",\"0\"],[\"1\",\"1\",\"0\",\"1\",\"0\"],[\"1\",\"1\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\"]]", "output": "1", "explanation": "" }
+    ],
+    "constraints": ["m == grid.length", "n == grid[i].length", "1 <= m, n <= 300"],
+    "hints": ["DFS from each unvisited '1'. Mark visited cells to avoid revisiting."],
+    "videoUrl": "https://www.youtube.com/watch?v=pV2kpPD66nE",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "longest-consecutive-sequence",
+    "number": 128,
+    "title": "Longest Consecutive Sequence",
+    "difficulty": "Medium",
+    "topics": ["Array", "Hash Set"],
+    "description": "Given an unsorted array of integers `nums`, return *the length of the longest consecutive elements sequence*.\n\nYou must write an algorithm that runs in `O(n)` time.",
+    "examples": [
+      { "input": "nums = [100,4,200,1,3,2]", "output": "4", "explanation": "[1,2,3,4]" },
+      { "input": "nums = [0,3,7,2,5,8,4,6,0,1]", "output": "9", "explanation": "" }
+    ],
+    "constraints": ["0 <= nums.length <= 10^5"],
+    "hints": ["Put all numbers in a set. For each number with no predecessor, count the streak."],
+    "videoUrl": "https://www.youtube.com/watch?v=P6RZZMu_maU",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "alien-dictionary",
+    "number": 269,
+    "title": "Alien Dictionary",
+    "difficulty": "Hard",
+    "topics": ["Graph", "Topological Sort"],
+    "description": "There is a new alien language that uses the English alphabet. You are given a list of strings `words` from the alien language's dictionary, where the strings in `words` are sorted lexicographically by the rules of this new language.\n\nReturn *a string of the unique letters in the new alien language sorted in lexicographically increasing order by the new language's rules*. If there is no solution, return `\"\"`. If there are multiple solutions, return **any of them**.",
+    "examples": [
+      { "input": "words = [\"wrt\",\"wrf\",\"er\",\"ett\",\"rftt\"]", "output": "\"wertf\"", "explanation": "" }
+    ],
+    "constraints": ["1 <= words.length <= 100"],
+    "hints": ["Build a graph from adjacent word pairs. Topological sort to get order."],
+    "videoUrl": "https://www.youtube.com/watch?v=6kTZYvNNyps",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "graph-valid-tree",
+    "number": 261,
+    "title": "Graph Valid Tree",
+    "difficulty": "Medium",
+    "topics": ["Graph", "Union Find"],
+    "description": "You have a graph of `n` nodes labeled from `0` to `n - 1`. You are given an integer `n` and a list of `edges`. Return `true` *if the edges of the given graph make up a valid tree, and* `false` *otherwise*.",
+    "examples": [
+      { "input": "n = 5, edges = [[0,1],[0,2],[0,3],[1,4]]", "output": "true", "explanation": "" },
+      { "input": "n = 5, edges = [[0,1],[1,2],[2,3],[1,3],[1,4]]", "output": "false", "explanation": "" }
+    ],
+    "constraints": ["1 <= n <= 2000", "0 <= edges.length <= 5000"],
+    "hints": ["A valid tree has exactly n-1 edges and no cycle. Use Union-Find or DFS."],
+    "videoUrl": "https://www.youtube.com/watch?v=bXsUuownnoQ",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "number-of-connected-components",
+    "number": 323,
+    "title": "Number of Connected Components in an Undirected Graph",
+    "difficulty": "Medium",
+    "topics": ["Graph", "Union Find"],
+    "description": "You have a graph of `n` nodes. You are given an integer `n` and an array `edges`. Return *the number of connected components in the graph*.",
+    "examples": [
+      { "input": "n = 5, edges = [[0,1],[1,2],[3,4]]", "output": "2", "explanation": "" }
+    ],
+    "constraints": ["1 <= n <= 2000"],
+    "hints": ["Union-Find or DFS/BFS to count connected components."],
+    "videoUrl": "https://www.youtube.com/watch?v=8f1XPm4WOUc",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "insert-interval",
+    "number": 57,
+    "title": "Insert Interval",
+    "difficulty": "Medium",
+    "topics": ["Array", "Intervals"],
+    "description": "You are given an array of non-overlapping intervals `intervals` sorted in ascending order and an interval `newInterval`. Insert `newInterval` into `intervals` such that `intervals` is still sorted and has no overlapping intervals.",
+    "examples": [
+      { "input": "intervals = [[1,3],[6,9]], newInterval = [2,5]", "output": "[[1,5],[6,9]]", "explanation": "" }
+    ],
+    "constraints": ["0 <= intervals.length <= 10^4"],
+    "hints": ["Add all intervals that end before newInterval starts, merge overlapping ones, then add the rest."],
+    "videoUrl": "https://www.youtube.com/watch?v=A8NUOmlwOlM",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "merge-intervals",
+    "number": 56,
+    "title": "Merge Intervals",
+    "difficulty": "Medium",
+    "topics": ["Array", "Intervals"],
+    "description": "Given an array of `intervals` where `intervals[i] = [starti, endi]`, merge all overlapping intervals.",
+    "examples": [
+      { "input": "intervals = [[1,3],[2,6],[8,10],[15,18]]", "output": "[[1,6],[8,10],[15,18]]", "explanation": "" }
+    ],
+    "constraints": ["1 <= intervals.length <= 10^4"],
+    "hints": ["Sort by start time. Merge if current start <= last end."],
+    "videoUrl": "https://www.youtube.com/watch?v=44H3cEC2fFM",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "non-overlapping-intervals",
+    "number": 435,
+    "title": "Non-overlapping Intervals",
+    "difficulty": "Medium",
+    "topics": ["Array", "Intervals", "Greedy"],
+    "description": "Given an array of intervals, return *the minimum number of intervals you need to remove to make the rest of the intervals non-overlapping*.",
+    "examples": [
+      { "input": "intervals = [[1,2],[2,3],[3,4],[1,3]]", "output": "1", "explanation": "" }
+    ],
+    "constraints": ["1 <= intervals.length <= 10^5"],
+    "hints": ["Sort by end time. Greedily keep intervals with earliest end time."],
+    "videoUrl": "https://www.youtube.com/watch?v=nONCGxWoUfM",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "meeting-rooms",
+    "number": 252,
+    "title": "Meeting Rooms",
+    "difficulty": "Easy",
+    "topics": ["Array", "Intervals"],
+    "description": "Given an array of meeting time intervals where `intervals[i] = [starti, endi]`, determine if a person could attend all meetings.",
+    "examples": [
+      { "input": "intervals = [[0,30],[5,10],[15,20]]", "output": "false", "explanation": "" },
+      { "input": "intervals = [[7,10],[2,4]]", "output": "true", "explanation": "" }
+    ],
+    "constraints": ["0 <= intervals.length <= 10^4"],
+    "hints": ["Sort by start time. Check if any interval starts before the previous one ends."],
+    "videoUrl": "https://www.youtube.com/watch?v=PaJxqZVPhbg",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "meeting-rooms-ii",
+    "number": 253,
+    "title": "Meeting Rooms II",
+    "difficulty": "Medium",
+    "topics": ["Array", "Intervals", "Heap"],
+    "description": "Given an array of meeting time intervals, return *the minimum number of conference rooms required*.",
+    "examples": [
+      { "input": "intervals = [[0,30],[5,10],[15,20]]", "output": "2", "explanation": "" }
+    ],
+    "constraints": ["1 <= intervals.length <= 10^4"],
+    "hints": ["Sort by start. Use a min-heap of end times. Pop if earliest end <= current start."],
+    "videoUrl": "https://www.youtube.com/watch?v=FdzJmTx9fHg",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "reverse-linked-list",
+    "number": 206,
+    "title": "Reverse Linked List",
+    "difficulty": "Easy",
+    "topics": ["Linked List"],
+    "description": "Given the `head` of a singly linked list, reverse the list, and return *the reversed list*.",
+    "examples": [
+      { "input": "head = [1,2,3,4,5]", "output": "[5,4,3,2,1]", "explanation": "" }
+    ],
+    "constraints": ["The number of nodes in the list is the range [0, 5000]."],
+    "hints": ["Iterative: use prev and curr pointers. Swap next pointers in place."],
+    "videoUrl": "https://www.youtube.com/watch?v=G0_I-ZF0S38",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "linked-list-cycle",
+    "number": 141,
+    "title": "Linked List Cycle",
+    "difficulty": "Easy",
+    "topics": ["Linked List", "Two Pointers"],
+    "description": "Given `head`, the head of a linked list, determine if the linked list has a cycle in it.",
+    "examples": [
+      { "input": "head = [3,2,0,-4], pos = 1", "output": "true", "explanation": "Tail connects to node index 1." }
+    ],
+    "constraints": ["The number of the nodes in the list is in the range [0, 10^4]."],
+    "hints": ["Floyd's cycle detection: slow moves 1 step, fast moves 2. They meet if cycle exists."],
+    "videoUrl": "https://www.youtube.com/watch?v=gBTe7lFR3vc",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "merge-two-sorted-lists",
+    "number": 21,
+    "title": "Merge Two Sorted Lists",
+    "difficulty": "Easy",
+    "topics": ["Linked List"],
+    "description": "You are given the heads of two sorted linked lists `list1` and `list2`. Merge the two lists into one **sorted** list.",
+    "examples": [
+      { "input": "list1 = [1,2,4], list2 = [1,3,4]", "output": "[1,1,2,3,4,4]", "explanation": "" }
+    ],
+    "constraints": ["The number of nodes in both lists is in the range [0, 50]."],
+    "hints": ["Use a dummy head node and compare values one by one."],
+    "videoUrl": "https://www.youtube.com/watch?v=XIdigk956u0",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "merge-k-sorted-lists",
+    "number": 23,
+    "title": "Merge K Sorted Lists",
+    "difficulty": "Hard",
+    "topics": ["Linked List", "Heap", "Divide & Conquer"],
+    "description": "You are given an array of `k` linked-lists `lists`, each linked-list is sorted in ascending order. Merge all the linked-lists into one sorted linked-list and return it.",
+    "examples": [
+      { "input": "lists = [[1,4,5],[1,3,4],[2,6]]", "output": "[1,1,2,3,4,4,5,6]", "explanation": "" }
+    ],
+    "constraints": ["k == lists.length", "0 <= k <= 10^4"],
+    "hints": ["Divide and conquer: merge pairs of lists repeatedly. Or use a min-heap."],
+    "videoUrl": "https://www.youtube.com/watch?v=q5a5OiGbT6Q",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "remove-nth-node-from-end",
+    "number": 19,
+    "title": "Remove Nth Node From End of List",
+    "difficulty": "Medium",
+    "topics": ["Linked List", "Two Pointers"],
+    "description": "Given the `head` of a linked list, remove the `n`th node from the end of the list and return its head.",
+    "examples": [
+      { "input": "head = [1,2,3,4,5], n = 2", "output": "[1,2,3,5]", "explanation": "" }
+    ],
+    "constraints": ["The number of nodes in the list is sz.", "1 <= sz <= 30"],
+    "hints": ["Use two pointers n apart. When fast reaches end, slow is at the target node."],
+    "videoUrl": "https://www.youtube.com/watch?v=XVuQxVej6y8",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "reorder-list",
+    "number": 143,
+    "title": "Reorder List",
+    "difficulty": "Medium",
+    "topics": ["Linked List", "Two Pointers"],
+    "description": "You are given the head of a singly linked-list: L0 → L1 → … → Ln - 1 → Ln. Reorder it to: L0 → Ln → L1 → Ln - 1 → L2 → Ln - 2 → …",
+    "examples": [
+      { "input": "head = [1,2,3,4]", "output": "[1,4,2,3]", "explanation": "" }
+    ],
+    "constraints": ["The number of nodes in the list is in the range [1, 5 * 10^4]."],
+    "hints": ["Find middle, reverse second half, then merge two halves."],
+    "videoUrl": "https://www.youtube.com/watch?v=S5bfdUTrKLM",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "set-matrix-zeroes",
+    "number": 73,
+    "title": "Set Matrix Zeroes",
+    "difficulty": "Medium",
+    "topics": ["Array", "Matrix"],
+    "description": "Given an `m x n` integer matrix `matrix`, if an element is `0`, set its entire row and column to `0`'s. You must do it **in place**.",
+    "examples": [
+      { "input": "matrix = [[1,1,1],[1,0,1],[1,1,1]]", "output": "[[1,0,1],[0,0,0],[1,0,1]]", "explanation": "" }
+    ],
+    "constraints": ["m == matrix.length", "n == matrix[0].length"],
+    "hints": ["Use the first row and column as markers to avoid extra space."],
+    "videoUrl": "https://www.youtube.com/watch?v=T41rL0L3Pnw",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "spiral-matrix",
+    "number": 54,
+    "title": "Spiral Matrix",
+    "difficulty": "Medium",
+    "topics": ["Array", "Matrix"],
+    "description": "Given an `m x n` matrix, return *all elements of the* matrix *in spiral order*.",
+    "examples": [
+      { "input": "matrix = [[1,2,3],[4,5,6],[7,8,9]]", "output": "[1,2,3,6,9,8,7,4,5]", "explanation": "" }
+    ],
+    "constraints": ["m == matrix.length", "n == matrix[i].length", "1 <= m, n <= 10"],
+    "hints": ["Maintain top/bottom/left/right boundaries and shrink them after each direction."],
+    "videoUrl": "https://www.youtube.com/watch?v=BJnMZNwUk1M",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "rotate-image",
+    "number": 48,
+    "title": "Rotate Image",
+    "difficulty": "Medium",
+    "topics": ["Array", "Matrix"],
+    "description": "You are given an `n x n` 2D matrix representing an image, rotate the image by **90** degrees (clockwise). You have to rotate the image **in-place**.",
+    "examples": [
+      { "input": "matrix = [[1,2,3],[4,5,6],[7,8,9]]", "output": "[[7,4,1],[8,5,2],[9,6,3]]", "explanation": "" }
+    ],
+    "constraints": ["n == matrix.length == matrix[i].length", "1 <= n <= 20"],
+    "hints": ["Transpose the matrix, then reverse each row."],
+    "videoUrl": "https://www.youtube.com/watch?v=fMSJSS7eO1w",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "word-search",
+    "number": 79,
+    "title": "Word Search",
+    "difficulty": "Medium",
+    "topics": ["Array", "Matrix", "Backtracking"],
+    "description": "Given an `m x n` grid of characters `board` and a string `word`, return `true` *if* `word` *exists in the grid*.\n\nThe word can be constructed from letters of sequentially adjacent cells, where adjacent cells are horizontally or vertically neighboring.",
+    "examples": [
+      { "input": "board = [[\"A\",\"B\",\"C\",\"E\"],[\"S\",\"F\",\"C\",\"S\"],[\"A\",\"D\",\"E\",\"E\"]], word = \"ABCCED\"", "output": "true", "explanation": "" }
+    ],
+    "constraints": ["m == board.length", "n = board[i].length", "1 <= m, n <= 6"],
+    "hints": ["DFS with backtracking. Mark cell as visited before recursing, restore after."],
+    "videoUrl": "https://www.youtube.com/watch?v=pfiQ_PS1g8E",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "longest-substring-without-repeating",
+    "number": 3,
+    "title": "Longest Substring Without Repeating Characters",
+    "difficulty": "Medium",
+    "topics": ["Sliding Window", "Hash Map"],
+    "description": "Given a string `s`, find the length of the **longest substring** without repeating characters.",
+    "examples": [
+      { "input": "s = \"abcabcbb\"", "output": "3", "explanation": "\"abc\"" },
+      { "input": "s = \"bbbbb\"", "output": "1", "explanation": "" }
+    ],
+    "constraints": ["0 <= s.length <= 5 * 10^4"],
+    "hints": ["Sliding window with a set. Move left pointer when a duplicate is found."],
+    "videoUrl": "https://www.youtube.com/watch?v=wiGpQwVHdE0",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "longest-repeating-character-replacement",
+    "number": 424,
+    "title": "Longest Repeating Character Replacement",
+    "difficulty": "Medium",
+    "topics": ["Sliding Window"],
+    "description": "You are given a string `s` and an integer `k`. You can choose any character of the string and change it to any other uppercase English character. You can perform this operation at most `k` times.\n\nReturn *the length of the longest substring containing the same letter you can get after performing the above operations*.",
+    "examples": [
+      { "input": "s = \"ABAB\", k = 2", "output": "4", "explanation": "" },
+      { "input": "s = \"AABABBA\", k = 1", "output": "4", "explanation": "" }
+    ],
+    "constraints": ["1 <= s.length <= 10^5", "0 <= k <= s.length"],
+    "hints": ["Sliding window. Window is valid if (window_size - max_freq) <= k."],
+    "videoUrl": "https://www.youtube.com/watch?v=gqXU1UyA8pk",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "minimum-window-substring",
+    "number": 76,
+    "title": "Minimum Window Substring",
+    "difficulty": "Hard",
+    "topics": ["Sliding Window", "Hash Map"],
+    "description": "Given two strings `s` and `t` of lengths `m` and `n` respectively, return *the* **minimum window substring** *of* `s` *such that every character in* `t` *(including duplicates) is included in the window*.",
+    "examples": [
+      { "input": "s = \"ADOBECODEBANC\", t = \"ABC\"", "output": "\"BANC\"", "explanation": "" }
+    ],
+    "constraints": ["m == s.length", "n == t.length", "1 <= m, n <= 10^5"],
+    "hints": ["Expand right pointer, shrink left when window is valid. Track 'have' vs 'need'."],
+    "videoUrl": "https://www.youtube.com/watch?v=jSto0O4AJbM",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "valid-anagram",
+    "number": 242,
+    "title": "Valid Anagram",
+    "difficulty": "Easy",
+    "topics": ["String", "Hash Map"],
+    "description": "Given two strings `s` and `t`, return `true` *if* `t` *is an anagram of* `s`*, and* `false` *otherwise*.",
+    "examples": [
+      { "input": "s = \"anagram\", t = \"nagaram\"", "output": "true", "explanation": "" },
+      { "input": "s = \"rat\", t = \"car\"", "output": "false", "explanation": "" }
+    ],
+    "constraints": ["1 <= s.length, t.length <= 5 * 10^4"],
+    "hints": ["Count character frequencies and compare."],
+    "videoUrl": "https://www.youtube.com/watch?v=9UtInBqnCgA",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "group-anagrams",
+    "number": 49,
+    "title": "Group Anagrams",
+    "difficulty": "Medium",
+    "topics": ["String", "Hash Map"],
+    "description": "Given an array of strings `strs`, group **the anagrams** together. You can return the answer in **any order**.",
+    "examples": [
+      { "input": "strs = [\"eat\",\"tea\",\"tan\",\"ate\",\"nat\",\"bat\"]", "output": "[[\"bat\"],[\"nat\",\"tan\"],[\"ate\",\"eat\",\"tea\"]]", "explanation": "" }
+    ],
+    "constraints": ["1 <= strs.length <= 10^4"],
+    "hints": ["Sort each string as a key. Group strings with the same sorted key."],
+    "videoUrl": "https://www.youtube.com/watch?v=vzdNOK2oB2E",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "valid-parentheses",
+    "number": 20,
+    "title": "Valid Parentheses",
+    "difficulty": "Easy",
+    "topics": ["String", "Stack"],
+    "description": "Given a string `s` containing just the characters `'('`, `')'`, `'{'`, `'}'`, `'['` and `']'`, determine if the input string is valid.",
+    "examples": [
+      { "input": "s = \"()\"", "output": "true", "explanation": "" },
+      { "input": "s = \"()[]{}\"", "output": "true", "explanation": "" },
+      { "input": "s = \"(]\"", "output": "false", "explanation": "" }
+    ],
+    "constraints": ["1 <= s.length <= 10^4"],
+    "hints": ["Use a stack. Push opening brackets. Pop and check on closing brackets."],
+    "videoUrl": "https://www.youtube.com/watch?v=WTzjTskDFMg",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "palindromic-substrings",
+    "number": 647,
+    "title": "Palindromic Substrings",
+    "difficulty": "Medium",
+    "topics": ["String", "Dynamic Programming"],
+    "description": "Given a string `s`, return *the number of* **palindromic substrings** *in it*.",
+    "examples": [
+      { "input": "s = \"abc\"", "output": "3", "explanation": "\"a\", \"b\", \"c\"." },
+      { "input": "s = \"aaa\"", "output": "6", "explanation": "\"a\", \"a\", \"a\", \"aa\", \"aa\", \"aaa\"." }
+    ],
+    "constraints": ["1 <= s.length <= 1000"],
+    "hints": ["Expand around each center (both odd and even length palindromes)."],
+    "videoUrl": "https://www.youtube.com/watch?v=4RACzI5-du8",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "longest-palindromic-substring",
+    "number": 5,
+    "title": "Longest Palindromic Substring",
+    "difficulty": "Medium",
+    "topics": ["String", "Dynamic Programming"],
+    "description": "Given a string `s`, return *the longest palindromic substring* in `s`.",
+    "examples": [
+      { "input": "s = \"babad\"", "output": "\"bab\"", "explanation": "\"aba\" is also a valid answer." },
+      { "input": "s = \"cbbd\"", "output": "\"bb\"", "explanation": "" }
+    ],
+    "constraints": ["1 <= s.length <= 1000"],
+    "hints": ["Expand around center for both odd and even length cases. Track max length."],
+    "videoUrl": "https://www.youtube.com/watch?v=XYQecbcd6_c",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "encode-decode-strings",
+    "number": 271,
+    "title": "Encode and Decode Strings",
+    "difficulty": "Medium",
+    "topics": ["String"],
+    "description": "Design an algorithm to encode a list of strings to a single string. The encoded string is then sent over the network and decoded back to the original list of strings.",
+    "examples": [
+      { "input": "strs = [\"lint\",\"code\",\"love\",\"you\"]", "output": "[\"lint\",\"code\",\"love\",\"you\"]", "explanation": "" }
+    ],
+    "constraints": ["1 <= strs.length <= 200"],
+    "hints": ["Prefix each string with its length followed by a delimiter like '#'."],
+    "videoUrl": "https://www.youtube.com/watch?v=B1k_sxOSgv8",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "maximum-depth-binary-tree",
+    "number": 104,
+    "title": "Maximum Depth of Binary Tree",
+    "difficulty": "Easy",
+    "topics": ["Tree", "DFS", "BFS"],
+    "description": "Given the `root` of a binary tree, return *its maximum depth*.",
+    "examples": [
+      { "input": "root = [3,9,20,null,null,15,7]", "output": "3", "explanation": "" }
+    ],
+    "constraints": ["The number of nodes in the tree is in the range [0, 10^4]."],
+    "hints": ["Recursively return 1 + max(depth(left), depth(right))."],
+    "videoUrl": "https://www.youtube.com/watch?v=hTM3phVI6YQ",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "same-tree",
+    "number": 100,
+    "title": "Same Tree",
+    "difficulty": "Easy",
+    "topics": ["Tree", "DFS"],
+    "description": "Given the roots of two binary trees `p` and `q`, write a function to check if they are the same or not. Two binary trees are considered the same if they are structurally identical, and the nodes have the same value.",
+    "examples": [
+      { "input": "p = [1,2,3], q = [1,2,3]", "output": "true", "explanation": "" },
+      { "input": "p = [1,2], q = [1,null,2]", "output": "false", "explanation": "" }
+    ],
+    "constraints": ["The number of nodes in both trees is in the range [0, 100]."],
+    "hints": ["Recursively compare values and subtrees."],
+    "videoUrl": "https://www.youtube.com/watch?v=vRbbcKXCxOw",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "invert-binary-tree",
+    "number": 226,
+    "title": "Invert Binary Tree",
+    "difficulty": "Easy",
+    "topics": ["Tree", "DFS", "BFS"],
+    "description": "Given the `root` of a binary tree, invert the tree, and return *its root*.",
+    "examples": [
+      { "input": "root = [4,2,7,1,3,6,9]", "output": "[4,7,2,9,6,3,1]", "explanation": "" }
+    ],
+    "constraints": ["The number of nodes in the tree is in the range [0, 100]."],
+    "hints": ["Recursively swap left and right children."],
+    "videoUrl": "https://www.youtube.com/watch?v=OnSn2XEQ4MY",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "binary-tree-maximum-path-sum",
+    "number": 124,
+    "title": "Binary Tree Maximum Path Sum",
+    "difficulty": "Hard",
+    "topics": ["Tree", "DFS", "Dynamic Programming"],
+    "description": "A **path** in a binary tree is a sequence of nodes where each pair of adjacent nodes in the sequence has an edge connecting them. The path does not need to pass through the root.\n\nGiven the `root` of a binary tree, return *the maximum* **path sum** *of any* **non-empty** *path*.",
+    "examples": [
+      { "input": "root = [1,2,3]", "output": "6", "explanation": "Path: 2->1->3" },
+      { "input": "root = [-10,9,20,null,null,15,7]", "output": "42", "explanation": "Path: 15->20->7" }
+    ],
+    "constraints": ["The number of nodes in the tree is in the range [1, 3 * 10^4]."],
+    "hints": ["At each node, max path through = node + max(0, left) + max(0, right). Update global max."],
+    "videoUrl": "https://www.youtube.com/watch?v=Hr5cWUld4vU",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "binary-tree-level-order-traversal",
+    "number": 102,
+    "title": "Binary Tree Level Order Traversal",
+    "difficulty": "Medium",
+    "topics": ["Tree", "BFS"],
+    "description": "Given the `root` of a binary tree, return *the level order traversal of its nodes' values* (i.e., from left to right, level by level).",
+    "examples": [
+      { "input": "root = [3,9,20,null,null,15,7]", "output": "[[3],[9,20],[15,7]]", "explanation": "" }
+    ],
+    "constraints": ["The number of nodes in the tree is in the range [0, 2000]."],
+    "hints": ["Use a queue. Process all nodes at each level before moving to the next."],
+    "videoUrl": "https://www.youtube.com/watch?v=6ZnyEApgFYg",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "serialize-deserialize-binary-tree",
+    "number": 297,
+    "title": "Serialize and Deserialize Binary Tree",
+    "difficulty": "Hard",
+    "topics": ["Tree", "BFS", "DFS"],
+    "description": "Serialization is the process of converting a data structure or object into a sequence of bits so that it can be stored in a file or memory buffer, or transmitted across a network connection link to be reconstructed later in the same or another computer environment.\n\nDesign an algorithm to serialize and deserialize a binary tree.",
+    "examples": [
+      { "input": "root = [1,2,3,null,null,4,5]", "output": "[1,2,3,null,null,4,5]", "explanation": "" }
+    ],
+    "constraints": ["The number of nodes in the tree is in the range [0, 10^4]."],
+    "hints": ["Use preorder traversal with '#' markers for null nodes."],
+    "videoUrl": "https://www.youtube.com/watch?v=u4JAi2JJhI8",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "subtree-of-another-tree",
+    "number": 572,
+    "title": "Subtree of Another Tree",
+    "difficulty": "Easy",
+    "topics": ["Tree", "DFS"],
+    "description": "Given the roots of two binary trees `root` and `subRoot`, return `true` if there is a subtree of `root` with the same structure and node values of `subRoot` and `false` otherwise.",
+    "examples": [
+      { "input": "root = [3,4,5,1,2], subRoot = [4,1,2]", "output": "true", "explanation": "" }
+    ],
+    "constraints": ["The number of nodes in the root tree is in the range [1, 2000]."],
+    "hints": ["At each node, check if isSameTree(root, subRoot). Recurse on children."],
+    "videoUrl": "https://www.youtube.com/watch?v=E36O5SWp-LE",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "construct-binary-tree-from-preorder-inorder",
+    "number": 105,
+    "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+    "difficulty": "Medium",
+    "topics": ["Tree", "DFS", "Divide & Conquer"],
+    "description": "Given two integer arrays `preorder` and `inorder`, construct and return *the binary tree*.",
+    "examples": [
+      { "input": "preorder = [3,9,20,15,7], inorder = [9,3,15,20,7]", "output": "[3,9,20,null,null,15,7]", "explanation": "" }
+    ],
+    "constraints": ["1 <= preorder.length <= 3000"],
+    "hints": ["preorder[0] is root. Find it in inorder to split left/right subtrees."],
+    "videoUrl": "https://www.youtube.com/watch?v=ihj4IQGZ2zc",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "validate-binary-search-tree",
+    "number": 98,
+    "title": "Validate Binary Search Tree",
+    "difficulty": "Medium",
+    "topics": ["Tree", "DFS", "BST"],
+    "description": "Given the `root` of a binary tree, *determine if it is a valid binary search tree (BST)*.",
+    "examples": [
+      { "input": "root = [2,1,3]", "output": "true", "explanation": "" },
+      { "input": "root = [5,1,4,null,null,3,6]", "output": "false", "explanation": "" }
+    ],
+    "constraints": ["The number of nodes in the tree is in the range [1, 10^4]."],
+    "hints": ["Pass min and max bounds down recursively. Each node must be strictly within bounds."],
+    "videoUrl": "https://www.youtube.com/watch?v=s6ATEkipzow",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "kth-smallest-element-in-bst",
+    "number": 230,
+    "title": "Kth Smallest Element in a BST",
+    "difficulty": "Medium",
+    "topics": ["Tree", "DFS", "BST"],
+    "description": "Given the `root` of a binary search tree, and an integer `k`, return *the* `kth` *smallest value (1-indexed) of all the values of the nodes in the tree*.",
+    "examples": [
+      { "input": "root = [3,1,4,null,2], k = 1", "output": "1", "explanation": "" }
+    ],
+    "constraints": ["The number of nodes in the tree is n.", "1 <= k <= n <= 10^4"],
+    "hints": ["Inorder traversal of BST gives sorted order. Return kth element."],
+    "videoUrl": "https://www.youtube.com/watch?v=5LUXSvjmGCw",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "lowest-common-ancestor-bst",
+    "number": 235,
+    "title": "Lowest Common Ancestor of a Binary Search Tree",
+    "difficulty": "Medium",
+    "topics": ["Tree", "BST"],
+    "description": "Given a binary search tree (BST), find the lowest common ancestor (LCA) node of two given nodes in the BST.",
+    "examples": [
+      { "input": "root = [6,2,8,0,4,7,9,null,null,3,5], p = 2, q = 8", "output": "6", "explanation": "" }
+    ],
+    "constraints": ["The number of nodes in the tree is in the range [2, 10^5]."],
+    "hints": ["If both p and q are less than root, go left. If both greater, go right. Else root is LCA."],
+    "videoUrl": "https://www.youtube.com/watch?v=gs2LMfuOR9k",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "implement-trie",
+    "number": 208,
+    "title": "Implement Trie (Prefix Tree)",
+    "difficulty": "Medium",
+    "topics": ["Trie", "Design"],
+    "description": "A trie (pronounced as 'try') or prefix tree is a tree data structure used to efficiently store and retrieve keys in a dataset of strings. Implement the Trie class with `insert`, `search`, and `startsWith` methods.",
+    "examples": [
+      { "input": "insert('apple'); search('apple'); startsWith('app')", "output": "true; true", "explanation": "" }
+    ],
+    "constraints": ["1 <= word.length <= 2000", "word and prefix consist only of lowercase English letters."],
+    "hints": ["Each node has children[26] and an isEnd flag."],
+    "videoUrl": "https://www.youtube.com/watch?v=oobqoCJlHA0",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "design-add-search-words-data-structure",
+    "number": 211,
+    "title": "Design Add and Search Words Data Structure",
+    "difficulty": "Medium",
+    "topics": ["Trie", "Design", "Backtracking"],
+    "description": "Design a data structure that supports adding new words and finding if a string matches any previously added string. The word may contain dots `'.'` where dots can be matched with any letter.",
+    "examples": [
+      { "input": "addWord('bad'); addWord('dad'); search('.ad')", "output": "true", "explanation": "" }
+    ],
+    "constraints": ["1 <= word.length <= 25"],
+    "hints": ["Use a Trie. For '.' in search, recurse into all children."],
+    "videoUrl": "https://www.youtube.com/watch?v=BTf05gs_8iU",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "word-search-ii",
+    "number": 212,
+    "title": "Word Search II",
+    "difficulty": "Hard",
+    "topics": ["Trie", "Backtracking", "Matrix"],
+    "description": "Given an `m x n` board of characters and a list of strings `words`, return *all words on the board*.",
+    "examples": [
+      { "input": "board = [[\"o\",\"a\",\"a\",\"n\"],[\"e\",\"t\",\"a\",\"e\"],[\"i\",\"h\",\"k\",\"r\"],[\"i\",\"f\",\"l\",\"v\"]], words = [\"oath\",\"pea\",\"eat\",\"rain\"]", "output": "[\"eat\",\"oath\"]", "explanation": "" }
+    ],
+    "constraints": ["m == board.length", "n == board[i].length", "1 <= m, n <= 12"],
+    "hints": ["Build a Trie from words. DFS on board, pruning using the Trie."],
+    "videoUrl": "https://www.youtube.com/watch?v=asbcE9mZz_U",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "find-median-from-data-stream",
+    "number": 295,
+    "title": "Find Median from Data Stream",
+    "difficulty": "Hard",
+    "topics": ["Heap", "Design"],
+    "description": "The **MedianFinder** class: `addNum(int num)` adds the integer `num` from the data stream to the data structure. `findMedian()` returns the median of all elements so far.",
+    "examples": [
+      { "input": "addNum(1); addNum(2); findMedian(); addNum(3); findMedian()", "output": "1.5; 2.0", "explanation": "" }
+    ],
+    "constraints": ["-10^5 <= num <= 10^5"],
+    "hints": ["Use a max-heap for the lower half and min-heap for upper half. Balance sizes."],
+    "videoUrl": "https://www.youtube.com/watch?v=itmhHWaHupI",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "top-k-frequent-elements",
+    "number": 347,
+    "title": "Top K Frequent Elements",
+    "difficulty": "Medium",
+    "topics": ["Array", "Heap", "Hash Map"],
+    "description": "Given an integer array `nums` and an integer `k`, return *the* `k` *most frequent elements*. You may return the answer in **any order**.",
+    "examples": [
+      { "input": "nums = [1,1,1,2,2,3], k = 2", "output": "[1,2]", "explanation": "" }
+    ],
+    "constraints": ["1 <= nums.length <= 10^5", "k is in the range [1, the number of unique elements in the array]"],
+    "hints": ["Count frequencies. Use bucket sort or a heap to get top k."],
+    "videoUrl": "https://www.youtube.com/watch?v=YPTqKIgVk-k",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "kth-largest-element-in-stream",
+    "number": 703,
+    "title": "Kth Largest Element in a Stream",
+    "difficulty": "Easy",
+    "topics": ["Heap", "Design"],
+    "description": "Design a class to find the `k`th largest element in a stream. Note that it is the `k`th largest element in the sorted order, not the `k`th distinct element.",
+    "examples": [
+      { "input": "k = 3, nums = [4,5,8,2]; add(3); add(5); add(10); add(9); add(4)", "output": "4; 5; 5; 8; 8", "explanation": "" }
+    ],
+    "constraints": ["1 <= k <= 10^4"],
+    "hints": ["Maintain a min-heap of size k. The root is always the kth largest."],
+    "videoUrl": "https://www.youtube.com/watch?v=hOjcdrqMoQ8",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "last-stone-weight",
+    "number": 1046,
+    "title": "Last Stone Weight",
+    "difficulty": "Easy",
+    "topics": ["Heap"],
+    "description": "You are given an array of integers `stones` where `stones[i]` is the weight of the `i`th stone. Each turn, we choose the **two heaviest** stones and smash them together. Return the weight of the last remaining stone. If there are no stones left, return `0`.",
+    "examples": [
+      { "input": "stones = [2,7,4,1,8,1]", "output": "1", "explanation": "" }
+    ],
+    "constraints": ["1 <= stones.length <= 30"],
+    "hints": ["Use a max-heap. Pop two heaviest, push remainder if non-zero."],
+    "videoUrl": "https://www.youtube.com/watch?v=B-QCq79-Vfw",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "k-closest-points-to-origin",
+    "number": 973,
+    "title": "K Closest Points to Origin",
+    "difficulty": "Medium",
+    "topics": ["Array", "Heap"],
+    "description": "Given an array of `points` where `points[i] = [xi, yi]` represents a point on the **X-Y** plane and an integer `k`, return the `k` closest points to the origin `(0, 0)`.",
+    "examples": [
+      { "input": "points = [[1,3],[-2,2]], k = 1", "output": "[[-2,2]]", "explanation": "" }
+    ],
+    "constraints": ["1 <= k <= points.length <= 10^4"],
+    "hints": ["Use a max-heap of size k. Keep the k smallest distances."],
+    "videoUrl": "https://www.youtube.com/watch?v=rI2EBUEMfTk",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "task-scheduler",
+    "number": 621,
+    "title": "Task Scheduler",
+    "difficulty": "Medium",
+    "topics": ["Heap", "Greedy"],
+    "description": "Given a characters array `tasks`, representing the tasks a CPU needs to do, where each letter represents a different task. Tasks could be done in any order. Each task is done in one unit of time. For each unit of time, the CPU could complete either one task or just be idle. There is a non-negative integer `n` that represents the cooldown interval between two same tasks.\n\nReturn *the minimum number of units of time that the CPU will take to finish all the given tasks*.",
+    "examples": [
+      { "input": "tasks = [\"A\",\"A\",\"A\",\"B\",\"B\",\"B\"], n = 2", "output": "8", "explanation": "A -> B -> idle -> A -> B -> idle -> A -> B" }
+    ],
+    "constraints": ["1 <= task.length <= 10^4", "0 <= n <= 100"],
+    "hints": ["Max-heap of frequencies + a queue for cooling tasks. Simulate time."],
+    "videoUrl": "https://www.youtube.com/watch?v=s8p8ukTyA2I",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "design-twitter",
+    "number": 355,
+    "title": "Design Twitter",
+    "difficulty": "Medium",
+    "topics": ["Heap", "Design", "Hash Map"],
+    "description": "Design a simplified version of Twitter where users can post tweets, follow/unfollow another user, and see the 10 most recent tweets in the user's news feed.",
+    "examples": [
+      { "input": "postTweet(1, 5); getNewsFeed(1); follow(1, 2); postTweet(2, 6); getNewsFeed(1)", "output": "[5]; [6, 5]", "explanation": "" }
+    ],
+    "constraints": ["1 <= userId, followerId, followeeId <= 500"],
+    "hints": ["Map users to tweet lists + followee sets. Use a heap for merging feeds."],
+    "videoUrl": "https://www.youtube.com/watch?v=pNichitDD2E",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "substring-with-concatenation-of-all-words",
+    "number": 30,
+    "title": "Sliding Window Maximum",
+    "difficulty": "Hard",
+    "topics": ["Sliding Window", "Deque"],
+    "description": "You are given an array of integers `nums`, there is a sliding window of size `k` which is moving from the very left of the array to the very right. Return *the max sliding window*.",
+    "examples": [
+      { "input": "nums = [1,3,-1,-3,5,3,6,7], k = 3", "output": "[3,3,5,5,6,7]", "explanation": "" }
+    ],
+    "constraints": ["1 <= nums.length <= 10^5", "1 <= k <= nums.length"],
+    "hints": ["Use a deque to maintain indices of useful elements in the current window."],
+    "videoUrl": "https://www.youtube.com/watch?v=DfljaUwZsOk",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "two-sum-ii",
+    "number": 167,
+    "title": "Two Sum II - Input Array Is Sorted",
+    "difficulty": "Medium",
+    "topics": ["Array", "Two Pointers", "Binary Search"],
+    "description": "Given a 1-indexed array of integers `numbers` that is already sorted in non-decreasing order, find two numbers such that they add up to a specific `target` number.",
+    "examples": [
+      { "input": "numbers = [2,7,11,15], target = 9", "output": "[1,2]", "explanation": "" }
+    ],
+    "constraints": ["2 <= numbers.length <= 3 * 10^4"],
+    "hints": ["Two pointers: left at start, right at end. Move based on sum vs target."],
+    "videoUrl": "https://www.youtube.com/watch?v=cQ1Oz4ckceM",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "trapping-rain-water",
+    "number": 42,
+    "title": "Trapping Rain Water",
+    "difficulty": "Hard",
+    "topics": ["Array", "Two Pointers", "Stack"],
+    "description": "Given `n` non-negative integers representing an elevation map where the width of each bar is `1`, compute how much water it can trap after raining.",
+    "examples": [
+      { "input": "height = [0,1,0,2,1,0,1,3,2,1,2,1]", "output": "6", "explanation": "" }
+    ],
+    "constraints": ["n == height.length", "1 <= n <= 2 * 10^4"],
+    "hints": ["Two pointers: track max left and max right. Water at i = min(maxL, maxR) - height[i]."],
+    "videoUrl": "https://www.youtube.com/watch?v=ZI2z5pq0TqA",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  },
+  {
+    "id": "binary-search",
+    "number": 704,
+    "title": "Binary Search",
+    "difficulty": "Easy",
+    "topics": ["Binary Search"],
+    "description": "Given an array of integers `nums` which is sorted in ascending order, and an integer `target`, write a function to search `target` in `nums`. If `target` exists, then return its index. Otherwise, return `-1`.",
+    "examples": [
+      { "input": "nums = [-1,0,3,5,9,12], target = 9", "output": "4", "explanation": "" }
+    ],
+    "constraints": ["1 <= nums.length <= 10^4"],
+    "hints": ["Classic binary search. mid = lo + (hi - lo) / 2."],
+    "videoUrl": "https://www.youtube.com/watch?v=s4DPM8ct1pI",
+    "encodedHint": "EhsdAxkKFhcbGhAX",
+    "passphrase": "neetcode"
+  }
+]

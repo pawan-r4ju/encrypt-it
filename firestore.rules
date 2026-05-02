@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /rooms/{roomId}/messages/{msgId} {
+      // Shared chat: every signed-in user must be able to list/read all messages in the room.
+      // Rules that only allow reads when senderId == request.auth.uid break peer sync.
+      allow get, list: if request.auth != null;
+      // senderId must match signed-in user; keep rules simple so serverTimestamp + client fields always match
+      allow create: if request.auth != null
+        && request.resource.data.senderId == request.auth.uid;
+      allow update, delete: if false;
+    }
+  }
+}
